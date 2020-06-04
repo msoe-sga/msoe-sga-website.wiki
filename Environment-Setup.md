@@ -25,7 +25,7 @@ Run `ssh-keygen`, and follow the steps to create a public/private key pair.
 In the github web interface, go to your profile > settings > SSH & GPG keys. Click on 'add a new SSH key'.
 Now you are going to `cat` the location of your public key, and copy your public key to the textbox in the Github web interface.
 For example, if my ssh key was located at /home/users/.ssh/id_rsa.pub, I would type
-`cat /home/users/.ssh/id_rsa.pub`, copy the output and copy it into Github.
+`cat ~/.ssh/id_rsa.pub`, copy the output and copy it into Github.
 
 If you're not sure where your public key went, double-check the output from your earlier `ssh-keygen`.
 Give your new key in github a title (like 'hobby-vm-keys' for example, just to tell you which machine is using the key), and save.
